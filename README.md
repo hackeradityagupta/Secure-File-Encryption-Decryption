@@ -4,11 +4,6 @@
 
 A simple desktop application designed to protect files through encryption and decryption using the Advanced Encryption Standard (AES). It provides a graphical interface that allows users to securely encrypt files and recover them using the correct secret key.
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![AES](https://img.shields.io/badge/Encryption-AES-green)
-![PyCryptodome](https://img.shields.io/badge/Library-PyCryptodome-orange)
-![Tkinter](https://img.shields.io/badge/GUI-Tkinter-red)
-![Cybersecurity](https://img.shields.io/badge/Domain-Cybersecurity-blueviolet)
 
 ---
 
